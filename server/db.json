@@ -1,0 +1,32 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Quần đùi",
+      "price": 4000,
+      "description": "Quần đùi đùi",
+      "imageUrl": "https://res.cloudinary.com/domsx82ar/image/upload/v1759239810/quan-short-nam-phong-cach-thoai-mai-lados-ld4156-jpg_c5ehu5.webp"
+    },
+    {
+      "id": 2,
+      "name": "Áo ngắn",
+      "price": 8500,
+      "description": "Áo",
+      "imageUrl": "https://res.cloudinary.com/domsx82ar/image/upload/v1759239844/1-4db3b09d-bd47-4f42-9b5c-2b33059a262d_ftgnvw.jpg"
+    },
+    {
+      "name": "",
+      "price": 0,
+      "description": "",
+      "imageUrl": "",
+      "id": 3
+    },
+    {
+      "name": "",
+      "price": 0,
+      "description": "",
+      "imageUrl": "",
+      "id": 4
+    }
+  ]
+}
